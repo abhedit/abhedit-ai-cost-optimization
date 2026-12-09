@@ -1,0 +1,73 @@
+/* ABHEDIT shared tokens and controls, used by the auth pages and the app. */
+:root {
+  font-family: Inter Variable, Inter, system-ui, sans-serif;
+  color: #101716;
+  background: #faf6ef;
+  --teal: #084e50;
+  --teal-dark: #063d3f;
+  --teal-side: #0a4c4f;
+  --teal-hover: #276768;
+  --paper: #faf6ef;
+  --card: #fffdf8;
+  --sage: #f1f2e9;
+  --mint: #e4eae0;
+  --line: #e0ded5;
+  --line-strong: #c9c6bb;
+  --text-2: #4b514c;
+  --text-3: #6b716c;
+  --focus: #08787a;
+  /* Categorical chart slots, validated for colour-vision deficiency against the card surface. */
+  --series-1: #00918a;
+  --series-2: #e0702c;
+  --series-3: #6a4ce2;
+  --series-4: #e9a400;
+  --series-5: #257de0;
+  --series-6: #d94f86;
+  --series-other: #8d928e;
+  /* Status colours: always shown with an icon and a label. */
+  --good: #0a8f20;
+  --warning: #b77800;
+  --serious: #d1622c;
+  --critical: #c93334;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--teal); }
+h1, h2, h3, p { margin: 0; }
+p { line-height: 1.5; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.wordmark { display: inline-flex; align-items: center; gap: .35em; font-weight: 770; letter-spacing: .15em; text-decoration: none; white-space: nowrap; color: inherit; }
+.wordmark img { width: 1.85em; height: auto; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; border: 1px solid transparent; border-radius: 8px; padding: .55em 1em; background: var(--teal); color: #fff; font-weight: 620; font-size: 15px; line-height: 1.2; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: var(--teal-dark); }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+.btn .ph { font-size: 1.15em; }
+.btn.secondary { background: var(--card); color: var(--teal); border-color: var(--line-strong); }
+.btn.secondary:hover { background: var(--mint); }
+.btn.ghost { background: transparent; color: inherit; border-color: transparent; }
+.btn.ghost:hover { background: var(--mint); }
+.btn.danger { background: var(--card); color: var(--critical); border-color: #e7b9b5; }
+.btn.danger:hover { background: #fbecea; }
+.btn.small { font-size: 13px; padding: .4em .7em; }
+.btn.block { width: 100%; }
+
+.field { display: grid; gap: 6px; font-weight: 600; font-size: 14px; }
+.field small { font-weight: 400; color: var(--text-2); }
+.input, .field input, .field select, .field textarea {
+  width: 100%; padding: 9px 11px; border: 1px solid #b7b9ac; border-radius: 7px; background: #fff; font-weight: 400; font-size: 15px;
+}
+.field textarea { resize: vertical; }
+.input:focus, .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--focus); outline-offset: 0; border-color: var(--focus); }
+
+.notice { padding: 10px 12px; border-radius: 8px; font-size: 14px; display: flex; gap: 8px; align-items: flex-start; }
+.notice .ph { font-size: 18px; flex: none; margin-top: 1px; }
+.notice.error { background: #fbecea; color: #8a1f1f; }
+.notice.success { background: #e3f1e4; color: #12521d; }
+.notice.info { background: #e6efec; color: #0c4446; }
+.notice:empty { display: none; }

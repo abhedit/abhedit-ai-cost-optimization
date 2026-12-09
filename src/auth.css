@@ -1,0 +1,27 @@
+.auth { min-height: 100dvh; display: grid; grid-template-columns: minmax(320px, 0.9fr) 1.1fr; }
+.auth-brand {
+  background: #08474a url('/footer-waves.webp') center bottom / cover; color: #fff;
+  padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+}
+.auth-brand .wordmark { font-size: 26px; color: #fff; }
+.auth-brand h2 { font-size: clamp(30px, 3.2vw, 46px); line-height: 1.08; letter-spacing: -.045em; max-width: 12em; margin-bottom: 28px; }
+.auth-brand ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; font-size: 17px; }
+.auth-brand li { display: flex; gap: 12px; align-items: center; }
+.auth-brand li i { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: #ffffff1f; font-size: 20px; flex: none; }
+.auth-brand > p { font-size: 13px; opacity: .75; }
+.auth-main { display: grid; place-items: center; padding: 32px 20px; }
+.auth-card { width: min(100%, 420px); display: grid; gap: 16px; }
+.auth-card h1 { font-size: 34px; letter-spacing: -.045em; }
+.auth-card .lead { color: var(--text-2); margin-top: -8px; }
+.auth-card #invite-fields { display: grid; gap: 16px; }
+.auth-card .btn { padding-block: .75em; font-size: 16px; margin-top: 4px; }
+.switch { text-align: center; color: var(--text-2); font-size: 14px; }
+.auth-mobile-mark { display: none; font-size: 22px; margin-bottom: 20px; }
+.auth-mobile-mark img { mix-blend-mode: multiply; }
+@media (max-width: 800px) {
+  .auth { grid-template-columns: 1fr; }
+  .auth-brand { display: none; }
+  .auth-main { place-items: start center; padding-top: 28px; }
+  .auth-mobile-mark { display: inline-flex; }
+  .auth-main { display: flex; flex-direction: column; align-items: center; }
+}

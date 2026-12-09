@@ -1,7 +1,7 @@
 import '@fontsource-variable/inter';
 import '@phosphor-icons/web/regular';
 import '@phosphor-icons/web/fill';
-import './style.css';
+import './marketing.css';
 
 const chart = document.querySelector('canvas');
 const chartContext = chart.getContext('2d');
@@ -115,25 +115,27 @@ for (const button of document.querySelectorAll('[data-consult]')) {
   });
 }
 form.querySelector('.close').addEventListener('click', () => dialog.close());
-form.addEventListener('submit', event => {
+const submit = form.querySelector('[type=submit]');
+form.addEventListener('submit', async event => {
   event.preventDefault();
-  const fields = new FormData(form);
-  const draft = [
-    'ABHEDIT AI cost optimization consultation',
-    '',
-    'Name: ' + fields.get('name'),
-    'Work email: ' + fields.get('email'),
-    'Company: ' + fields.get('company'),
-    '',
-    fields.get('message'),
-  ].join('\n');
-
-  const file = new Blob([draft], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(file);
-  const download = document.createElement('a');
-  download.href = url;
-  download.download = 'abhedit-consultation-request.txt';
-  download.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  status.textContent = 'Your request draft is ready to download. You can share it with your ABHEDIT contact.';
+  const fields = Object.fromEntries(new FormData(form));
+  submit.disabled = true;
+  status.textContent = '';
+  try {
+    const response = await fetch('/api/leads', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'abhedit' },
+      body: JSON.stringify({ ...fields, source: 'website' }),
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error ?? 'We could not send your request. Please try again.');
+    form.reset();
+    status.textContent = 'Thanks. Your request is with the ABHEDIT team and an advisor will be in touch.';
+  } catch (error) {
+    status.textContent = error.message === 'Failed to fetch' ? 'We could not reach ABHEDIT. Check your connection and try again.' : error.message;
+  } finally {
+    submit.disabled = false;
+  }
 });
+
+document.querySelector('#year').textContent = new Date().getFullYear();

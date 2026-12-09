@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#084e50">
+  <link rel="icon" type="image/webp" href="/mark.webp">
+  <title>Join a workspace | ABHEDIT</title>
+  <script type="module" src="/src/auth-page.js"></script>
+</head>
+<body class="auth" data-page="invite">
+  <aside class="auth-brand">
+    <a class="wordmark" href="/"><img src="/mark-light.webp" alt="">ABHEDIT</a>
+    <div>
+      <h2>Know what AI costs your business.</h2>
+      <ul>
+        <li><i class="ph ph-chart-bar" aria-hidden="true"></i>Track spend across models, licenses and agents</li>
+        <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i>Find idle seats and expensive model usage</li>
+        <li><i class="ph ph-shield-check" aria-hidden="true"></i>Set team budgets and catch overruns early</li>
+      </ul>
+    </div>
+    <p>&copy; ABHEDIT</p>
+  </aside>
+  <main class="auth-main">
+    <a class="wordmark auth-mobile-mark" href="/"><img src="/mark.webp" alt="">ABHEDIT</a>
+    <form class="auth-card" id="auth-form" novalidate>
+      <h1 id="invite-title">Join workspace</h1>
+      <p class="lead" id="invite-lead">Checking your invitation…</p>
+      <p class="notice error" role="alert" id="form-error"></p>
+      <div id="invite-fields" hidden>
+        <label class="field">Email<input type="email" name="email" readonly></label>
+        <label class="field" id="name-field">Full name<input name="name" autocomplete="name" maxlength="120"></label>
+        <label class="field">Password<input type="password" name="password" autocomplete="new-password" minlength="10"><small id="password-hint">At least 10 characters.</small></label>
+        <button class="btn block" type="submit">Accept invitation</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

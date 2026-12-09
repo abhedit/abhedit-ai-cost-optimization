@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a4c4f">
+  <link rel="icon" type="image/webp" href="/mark.webp">
+  <title>ABHEDIT</title>
+  <script type="module" src="/src/app/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div class="shell" id="shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <a class="wordmark" href="#/"><img src="/mark-light.webp" alt="">ABHEDIT</a>
+        <button class="icon-btn menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><i class="ph ph-list" aria-hidden="true"></i></button>
+      </div>
+      <div class="nav-panel" id="nav-panel">
+        <label class="workspace-switch">
+          <span class="visually-hidden">Workspace</span>
+          <select id="workspace-select"></select>
+        </label>
+        <nav aria-label="App">
+          <a href="#/" data-route="overview"><i class="ph ph-squares-four" aria-hidden="true"></i>Overview</a>
+          <a href="#/spend" data-route="spend"><i class="ph ph-chart-bar" aria-hidden="true"></i>Spend explorer</a>
+          <a href="#/budgets" data-route="budgets"><i class="ph ph-shield-check" aria-hidden="true"></i>Budgets</a>
+          <a href="#/savings" data-route="savings"><i class="ph ph-lightbulb" aria-hidden="true"></i>Savings<span class="nav-count" id="savings-count" hidden></span></a>
+          <a href="#/licenses" data-route="licenses"><i class="ph ph-identification-card" aria-hidden="true"></i>Licenses</a>
+          <a href="#/data" data-route="data"><i class="ph ph-plugs-connected" aria-hidden="true"></i>Data sources</a>
+          <a href="#/settings" data-route="settings"><i class="ph ph-gear-six" aria-hidden="true"></i>Settings</a>
+          <a href="#/admin" data-route="admin" id="admin-link" hidden><i class="ph ph-buildings" aria-hidden="true"></i>ABHEDIT admin</a>
+        </nav>
+        <div class="sidebar-foot">
+          <a class="plan-chip" href="#/settings/billing" id="plan-chip"></a>
+          <div class="user-row">
+            <span class="avatar" id="user-avatar" aria-hidden="true"></span>
+            <span class="user-meta"><strong id="user-name"></strong><span id="user-email"></span></span>
+            <button class="icon-btn" type="button" id="logout" aria-label="Sign out" title="Sign out"><i class="ph ph-sign-out" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+  <div class="boot" id="boot"><img src="/mark.webp" alt=""><span>Loading ABHEDIT…</span></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="modal" id="modal" aria-labelledby="modal-title"></dialog>
+</body>
+</html>

@@ -5,9 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf6ef">
   <link rel="icon" type="image/webp" href="/mark.webp">
-  <meta name="description" content="ABHEDIT helps IT and finance teams see where AI spend goes, identify waste, and set manageable budgets.">
+  <meta name="description" content="ABHEDIT is the AI cost optimization platform for IT and finance teams: track AI spend across models, licenses and agents, find savings, and set team budgets.">
+  <meta property="og:title" content="ABHEDIT | AI Cost Optimization">
+  <meta property="og:description" content="Track AI spend across models, licenses and agents, find savings, and set team budgets.">
+  <meta property="og:type" content="website">
   <title>AI Cost Optimization | ABHEDIT</title>
-  <script type="module" src="/src.js"></script>
+  <script type="module" src="/src/marketing.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -15,10 +18,15 @@
     <a class="wordmark" href="#overview" aria-label="ABHEDIT home"><img src="/mark.webp" alt="">ABHEDIT</a>
     <nav aria-label="Main navigation">
       <a href="#overview" class="active">Overview</a>
+      <a href="#product">Product</a>
       <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <button class="button compact" type="button" data-consult>Request a consultation</button>
+    <div class="header-actions">
+      <a class="signin" href="/login.html">Sign in</a>
+      <a class="button compact" href="/signup.html">Start free</a>
+    </div>
   </header>
   <main id="main">
     <section class="hero" id="overview" aria-labelledby="hero-title">
@@ -26,7 +34,11 @@
         <div>
           <h1 id="hero-title">Know what AI costs your business.</h1>
           <p>See where AI spend goes, identify waste, and set budgets your teams can manage.</p>
-          <button class="button" type="button" data-consult>Request a consultation <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+          <div class="hero-actions">
+            <a class="button" href="/signup.html">Start free <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+            <button class="button outline" type="button" data-consult>Talk to an advisor</button>
+          </div>
+          <p class="hero-note">Free Starter plan. No card required.</p>
         </div>
         <div class="breakdown">
           <div class="breakdown-header"><h2>AI Spend Breakdown</h2><span class="sample">Illustrative data</span></div>
@@ -48,6 +60,18 @@
       <article><i class="ph-fill ph-chart-bar" aria-hidden="true"></i><h2>Track usage</h2><p>Get a clear view of AI spend across models, licenses, and agents, by team or project.</p></article>
       <article><i class="ph ph-magnifying-glass" aria-hidden="true"></i><h2>Find savings</h2><p>Spot underused licenses, inefficient model usage, and other costs you can reduce.</p></article>
       <article><i class="ph ph-stack" aria-hidden="true"></i><h2>Set budgets</h2><p>Define spending limits by team and keep AI costs in line with business priorities.</p></article>
+    </section>
+    <section class="wrap product" id="product" aria-labelledby="product-title">
+      <h2 class="section-title" id="product-title">One place for every AI cost</h2>
+      <p class="section-lead">The ABHEDIT platform brings API usage, seat licenses and agent runs together, then tells you what to do about them.</p>
+      <div class="feature-grid">
+        <article><i class="ph ph-squares-four" aria-hidden="true"></i><h3>Spend dashboard</h3><p>Daily spend, month-end forecasts and breakdowns by team, provider and category.</p></article>
+        <article><i class="ph ph-lightbulb" aria-hidden="true"></i><h3>Savings recommendations</h3><p>Idle seats, premium-model overuse, spend spikes and untagged usage, each with an estimated monthly saving.</p></article>
+        <article><i class="ph ph-shield-check" aria-hidden="true"></i><h3>Team budgets</h3><p>Monthly budgets with owners, alert thresholds and run-rate forecasts so overruns surface early.</p></article>
+        <article><i class="ph ph-identification-card" aria-hidden="true"></i><h3>License tracking</h3><p>Seat counts and activity for ChatGPT, Copilot, Claude and other subscriptions, ready for renewal talks.</p></article>
+        <article><i class="ph ph-plugs-connected" aria-hidden="true"></i><h3>CSV and API ingestion</h3><p>Import invoices and usage exports, or push records daily from your gateway or FinOps pipeline.</p></article>
+        <article><i class="ph ph-users-three" aria-hidden="true"></i><h3>Built for teams</h3><p>Workspaces, roles and invitations so IT, finance and team leads see the same numbers.</p></article>
+      </div>
     </section>
     <section class="process" id="how-it-works" aria-labelledby="process-title">
       <div class="wrap">
@@ -75,29 +99,61 @@
         </div>
       </div>
     </section>
+    <section class="wrap pricing" id="pricing" aria-labelledby="pricing-title">
+      <h2 class="section-title" id="pricing-title">Pricing</h2>
+      <p class="section-lead">Start on your own for free. Upgrade when you want more teams, longer history, or an ABHEDIT advisor alongside you.</p>
+      <div class="price-grid">
+        <article>
+          <h3>Starter</h3><p class="price">Free</p><p>For a first look at where AI spend goes.</p>
+          <ul><li>Up to 3 members</li><li>Up to 5 teams with budgets</li><li>CSV import and 1 API key</li><li>90 days of history</li><li>Savings recommendations</li></ul>
+          <a class="button outline" href="/signup.html">Start free</a>
+        </article>
+        <article class="featured">
+          <span class="badge">Most popular</span>
+          <h3>Growth</h3><p class="price">$249<span> / month</span></p><p>For IT and finance teams running AI cost reviews every month.</p>
+          <ul><li>Up to 25 members</li><li>Up to 50 teams with budgets</li><li>10 API keys for automated ingestion</li><li>2 years of history</li><li>Quarterly review with an ABHEDIT advisor</li></ul>
+          <a class="button" href="/signup.html">Start free, then upgrade</a>
+        </article>
+        <article>
+          <h3>Enterprise</h3><p class="price">Custom</p><p>For organisations that want ABHEDIT to run cost optimisation with them.</p>
+          <ul><li>Unlimited members, teams and keys</li><li>Unlimited history</li><li>Dedicated ABHEDIT advisor</li><li>Custom integrations and SSO</li><li>Invoice billing</li></ul>
+          <button class="button outline" type="button" data-consult>Talk to ABHEDIT</button>
+        </article>
+      </div>
+    </section>
     <section id="faq" class="wrap faq" aria-labelledby="faq-title">
       <h2 class="section-title" id="faq-title">FAQ</h2>
       <div>
         <details name="faq"><summary>What data do we need to get started?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>Start with recent invoices, license counts, and any usage reports you already have. These can help identify your biggest costs and where more detail would be useful.</p></details>
         <details name="faq"><summary>Can we set budgets by team or project?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>Yes. Use team or project spend to set budgets, assign owners, and agree when to review unexpected changes.</p></details>
         <details name="faq"><summary>How quickly will we see results?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>Timing depends on how readily you can access usage and billing data. A first review can surface unused licenses and unusual spikes worth investigating.</p></details>
+        <details name="faq"><summary>Which tools can we bring in?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>Any AI provider or subscription. Import CSV exports from OpenAI, Anthropic, Azure, AWS, Google, GitHub, Microsoft and others, or send records from your own systems through the ABHEDIT API.</p></details>
+        <details name="faq"><summary>How is our data protected?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>ABHEDIT stores spend and usage figures, not prompts or model outputs. Each workspace is isolated, passwords and API keys are stored as one-way hashes, and you can delete your data at any time.</p></details>
+        <details name="faq"><summary>Can ABHEDIT help us act on the findings?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p>Yes. Growth includes a quarterly review with an ABHEDIT advisor, and Enterprise customers get a dedicated advisor to validate savings with teams, prepare renewals and set policies.</p></details>
       </div>
     </section>
   </main>
   <footer class="footer">
     <h2>Get clarity on your AI spend.</h2>
-    <button class="button inverse" type="button" data-consult>Request a consultation <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+    <div class="footer-actions">
+      <a class="button inverse" href="/signup.html">Start free <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+      <button class="button inverse-outline" type="button" data-consult>Request a consultation</button>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#product">Product</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/login.html">Sign in</a>
+    </nav>
+    <p class="copyright">&copy; <span id="year"></span> ABHEDIT. All rights reserved.</p>
   </footer>
   <dialog id="consultation" aria-labelledby="consult-title">
     <form id="consult-form">
       <button type="button" class="close" aria-label="Close consultation form"><i class="ph ph-x" aria-hidden="true"></i></button>
       <h2 id="consult-title">Request a consultation</h2>
-      <p>Tell us what you’d like to review. This preview lets you download a draft of your request.</p>
+      <p>Tell us what you’d like to review and an ABHEDIT advisor will get back to you.</p>
       <label>Full name<input name="name" autocomplete="name" required></label>
       <label>Work email<input type="email" name="email" autocomplete="email" required></label>
       <label>Company<input name="company" autocomplete="organization" required></label>
       <label>What would you like to review?<textarea name="message" rows="3"></textarea></label>
-      <button type="submit" class="button">Download request draft</button>
+      <button type="submit" class="button">Send request</button>
       <p class="form-status" role="status"></p>
     </form>
   </dialog>

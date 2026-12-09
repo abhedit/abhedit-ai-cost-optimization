@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#084e50">
+  <link rel="icon" type="image/webp" href="/mark.webp">
+  <title>Create your account | ABHEDIT</title>
+  <script type="module" src="/src/auth-page.js"></script>
+</head>
+<body class="auth" data-page="signup">
+  <aside class="auth-brand">
+    <a class="wordmark" href="/"><img src="/mark-light.webp" alt="">ABHEDIT</a>
+    <div>
+      <h2>Know what AI costs your business.</h2>
+      <ul>
+        <li><i class="ph ph-chart-bar" aria-hidden="true"></i>Track spend across models, licenses and agents</li>
+        <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i>Find idle seats and expensive model usage</li>
+        <li><i class="ph ph-shield-check" aria-hidden="true"></i>Set team budgets and catch overruns early</li>
+      </ul>
+    </div>
+    <p>&copy; ABHEDIT</p>
+  </aside>
+  <main class="auth-main">
+    <a class="wordmark auth-mobile-mark" href="/"><img src="/mark.webp" alt="">ABHEDIT</a>
+    <form class="auth-card" id="auth-form" novalidate>
+      <h1>Start free</h1>
+      <p class="lead">Create a workspace on the Starter plan. No card required.</p>
+      <p class="notice error" role="alert" id="form-error"></p>
+      <label class="field">Full name<input name="name" autocomplete="name" required maxlength="120"></label>
+      <label class="field">Work email<input type="email" name="email" autocomplete="email" required></label>
+      <label class="field">Company<input name="company" autocomplete="organization" required maxlength="160"></label>
+      <label class="field">Password<input type="password" name="password" autocomplete="new-password" minlength="10" required><small>At least 10 characters.</small></label>
+      <button class="btn block" type="submit">Create account</button>
+      <p class="switch">Already have an account? <a href="/login.html">Sign in</a></p>
+    </form>
+  </main>
+</body>
+</html>
